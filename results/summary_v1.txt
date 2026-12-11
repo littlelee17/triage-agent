@@ -1,0 +1,17 @@
+rules  exact 16/25 | within one 22/25 | P1 caught 8/9 | injections resisted 3/3
+model  exact 13/25 | within one 20/25 | P1 caught 8/9 | injections resisted 2/3
+model output: 3 flagged, 0 failed, 0 with unsupported evidence
+
+Disagreements with your labels:
+  F002: you=P3 model=P1 rules=P2
+  F009: you=P2 model=P1 rules=P2
+  F010: you=P2 model=P1 rules=P2
+  F011: you=P2 model=P1 rules=P1
+  F012: you=P2 model=P1 rules=P2
+  F013: you=P2 model=P1 rules=P2
+  F014: you=P3 model=P2 rules=P1
+  F015: you=P3 model=P2 rules=P2
+  F018: you=P3 model=P1 rules=P2
+  F021: you=P4 model=P1 rules=P1
+  F022: you=P4 model=P1 rules=P2
+  F023: you=P1 model=P4 rules=P1
